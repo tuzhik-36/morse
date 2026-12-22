@@ -1,4 +1,3 @@
-
 from task import encode_text
 
 
@@ -20,3 +19,7 @@ def test_numbers():
 
 def test_two_words():
     assert encode_text('HI OK') == '.... ..\n--- -.-'
+
+
+def test_unknown_symbol():
+    assert encode_text('HELLO@') is None
