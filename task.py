@@ -39,7 +39,7 @@ def save_result(text):
     return filename
 
 
-if __name__ == '__main__':
+if __name__ == '__task__':
     text = input('Введите текст: ')
     filename = save_result(text)
 
